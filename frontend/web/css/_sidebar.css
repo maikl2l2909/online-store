@@ -1,0 +1,20 @@
+
+.sidebar {
+    margin: 8px;
+    position: relative;
+    background: #fff;
+    width: 249px;
+}
+
+.sidebar-header {
+    padding: 16px 16px 12px;
+    border-bottom: 1px solid #f0f0f0;
+    font-weight: 500;
+    font-size: 18px;
+    letter-spacing: 0.3px;
+}
+
+.sidebar-filter {
+    padding: 16px;
+    border-bottom: 1px solid #f0f0f0;
+}

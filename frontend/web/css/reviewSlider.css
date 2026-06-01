@@ -1,0 +1,111 @@
+.reviewsBlock{
+    display: none;
+}
+.reviewImg{
+    max-width: 100%;
+}
+.reviewDesc{
+    display: flex;
+    display: -ms-flexbox;
+    display: -webkit-flex;
+    flex-direction: row;
+    -webkit-flex-direction: row;
+    -ms-flex-direction: row;
+    align-items: center;
+    -webkit-align-items: center;
+    -ms-align-items: center;
+    padding-top: 15px;
+}
+.reviewUser{
+    padding: 0 0 0 15px;
+}
+.reviewUser *{
+    vertical-align: middle;
+    vertical-align: -moz-middle-with-baseline;
+    vertical-align: -webkit-baseline-middle;
+}
+.reviewUser, .reviewDate{
+    font-size: 13px;
+}
+.reviewDate{
+    color: #337ab7;
+    text-align: right;
+    padding: 0 20px 0 0;
+}
+.nopadding{
+    padding: 0;
+}
+.nopadding div{
+    padding: 0;
+    padding-left: 15px;
+}
+.multiple-items .slick-arrow {
+    width: 30px;
+    height: 26px;
+}
+.multiple-items .slick-list, .multiple-items .slick-track, .multiple-items .item{
+    display: flex;
+    display: -ms-flexbox;
+    display: -webkit-flex;
+}
+.multiple-items .slick-track {
+    align-items: stretch;
+    -ms-align-items: stretch;
+    -webkit-align-items: stretch;
+}
+.multiple-items .slick-track a ,.multiple-items *, .multiple-items * *{
+    outline: none;
+}
+.multiple-items{
+    padding: 0 10px;
+}
+.multiple-items button.slick-disabled:before {
+    display: none;
+}
+.multiple-items .slick-next{
+    right: 0;
+}
+.multiple-items .slick-prev{
+    left: 0;
+}
+.multiple-items .slick-next, .multiple-items .slick-prev{
+    z-index: 1;
+}
+.multiple-items .slick-prev:before, .multiple-items .slick-next:before {
+    opacity: 1;
+    color: #9e2785;
+    font-size: 30px;
+}
+.multiple-items .item{
+    box-shadow: 0 0 2px 1px rgba(0, 0, 0, 0.1);
+    -webkit-box-shadow: 0 0 2px 1px rgba(0, 0, 0, 0.1);
+    -moz-box-shadow: 0 0 2px 1px rgba(0, 0, 0, 0.1);
+    height: 100%;
+    margin: 0 10px;
+    background-color: whitesmoke;
+    padding: 15px;
+    flex-direction: column;
+    justify-content: space-between;
+    -webkit-justify-content: space-between;
+    -ms-justify-content: space-between;
+}
+.reviewContent{
+    overflow-y: hidden;
+    height: 167px;
+}
+.reviewContent h3{
+    margin-top: 0;
+    font-size: 18px;
+    color: #3a87ad;
+}
+@media (max-width: 1100px) {
+    .reviewContent{
+        height: 130px;
+    }
+    .reviewContent, .reviewUser span, .reviewDate {
+        font-size: 13px;
+    }
+    .reviewContent h3 {
+        font-size: 15px;
+    }
+}

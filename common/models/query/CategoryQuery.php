@@ -1,0 +1,39 @@
+<?php
+
+namespace common\models\query;
+
+/**
+ * This is the ActiveQuery class for [[\common\models\Category]].
+ *
+ * @see \common\models\Category
+ */
+class CategoryQuery extends \yii\db\ActiveQuery
+{
+    public function active()
+    {
+        return $this->andWhere(['category.status' => STATUS_ACTIVE]);
+    }
+
+    public function parent()
+    {
+        return $this->andWhere(['category.parent_id' => NULL]);
+    }
+
+    /**
+     * @inheritdoc
+     * @return \common\models\Category[]|array
+     */
+    public function all($db = null)
+    {
+        return parent::all($db);
+    }
+
+    /**
+     * @inheritdoc
+     * @return \common\models\Category|array|null
+     */
+    public function one($db = null)
+    {
+        return parent::one($db);
+    }
+}

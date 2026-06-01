@@ -1,0 +1,198 @@
+html * {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+.h1, .h2, .h3, .h4, body, h1, h2, h3, h4, h5, h6 {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400;
+}
+/*@media (max-width: 480px) {
+    body {
+        font-size: 16px;
+    }
+}*/
+
+body > .header .logo {
+  font-family: inherit;
+}
+body > .header .navbar .nav > li > a > .badge {
+  position: absolute;
+  top: 4px;
+  right: 0;
+  font-size: 75%;
+}
+body .navbar-nav > .notifications-menu > .dropdown-menu > li .menu > li > a > .glyphicon,
+body .navbar-nav > .notifications-menu > .dropdown-menu > li .menu > li > a > .fa,
+body .navbar-nav > .notifications-menu > .dropdown-menu > li .menu > li > a > .ion {
+  background: none;
+  color: inherit;
+}
+body .user-panel > .info {
+  padding-left: 10px;
+}
+.content-header > h1 {
+    color: #333333;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 28px;
+}
+.breadcrumbs {
+    background-color: transparent;
+}
+.box {
+    -webkit-border-radius: 6px;
+    -moz-border-radius: 6px;
+    border-radius: 6px;
+}
+@media screen and (max-width: 480px) {
+    .kv-table-wrap td, .kv-table-wrap th {
+        display: table-cell;
+        width: 100% !important;
+        /*text-align: center;*/
+        font-size: inherit;
+    }
+    .kv-table-wrap tr > td:first-child {
+        border-top: none;
+        margin-top: 10px;
+        font-size: inherit;
+    }
+}
+@media screen and (max-width: 767px) {
+    .table-responsive > .table > thead > tr > th,
+    .table-responsive > .table > tbody > tr > th,
+    .table-responsive > .table > tfoot > tr > th,
+    .table-responsive > .table > thead > tr > td,
+    .table-responsive > .table > tbody > tr > td,
+    .table-responsive > .table > tfoot > tr > td {
+        white-space: normal;
+    }
+}
+.kv-editable-form {
+  word-wrap: break-word;
+}
+/*# sourceMappingURL=style.map *//*# sourceMappingURL=style.map */
+
+.descLabel {
+    font-size: 13px;
+    font-weight: normal;
+    font-style: italic;
+}
+
+.grid-view .table td {
+    border-left: none;
+    border-right: none;
+}
+
+#orderView input {
+    border: 1px solid #ccc;
+}
+
+.fas {
+    width: 20px;
+}
+label {
+    /*font-size: 12px;
+    font-weight: 400;*/
+    color: rgba(0, 0, 0, 0.54);
+    font: 400 12px/16px Roboto,Arial,sans-serif;
+    letter-spacing: .3px;
+    color: #5f6368;
+}
+.chosen-container-single .chosen-single {
+    -webkit-border-radius: 0 !important;
+    -moz-border-radius: 0 !important;
+    border-radius: 0 !important;
+}
+.btn {
+  text-transform: uppercase;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 16px;
+  letter-spacing: 0.01em;
+  padding: 10px 20px;
+  min-width: 5.14em;
+  /*border-radius: 2px;*/
+  -webkit-border-radius: 100px;
+  -moz-border-radius: 100px;
+  border-radius: 100px;
+  border: none;
+  height: 36px;
+  transition: box-shadow 0.2s ease;
+  vertical-align: super;
+  cursor: pointer;
+  outline: none;
+}
+.btn-default, .btn-default:hover {
+    background-color: transparent;
+    color: #444;
+    border: 1px solid #cbcbcb;
+}
+.btn.btn-primary,
+.btn.btn-primary:hover,
+.btn.btn-primary:focus {
+  background: #2874f0;
+  color: #fff;
+  box-shadow: 0 2px 4px 0 rgba(0, 0, 0, .2);
+  border: none;
+}
+.skype-button-wrapper {
+    padding: 0;
+}
+.skype-button-wrapper img {
+    margin: 10px 20px !important;
+    vertical-align: unset !important;
+}
+.card {
+    border: 1px solid #dadce0;
+    -webkit-border-radius: 6px;
+    -moz-border-radius: 6px;
+    border-radius: 6px;
+    margin: 0 0 16px;
+}
+.card-header, .card-body {
+    padding: 24px 24px 16px;
+}
+h2 {
+    font-size: 1em;
+    font-weight: normal;
+    margin: 0;
+    padding: 0;
+}
+.order-view h2, .card-header h2 {
+    color: rgba(0,0,0,0.87);
+    font-size: 18px;
+    font-weight: 400;
+    display: inline-block;
+    margin-bottom: 16px;
+}
+.card-header h2 {
+    margin: 0;
+}
+.card-body {
+    padding-top: 0;
+}
+.event-item {
+    /*padding-bottom: 4px;*/
+}
+.event-header {
+    display: flex;
+    font-weight: 400;
+    color: rgba(0,0,0,0.54);
+    line-height: 18px;
+    font-size: 12px;
+}
+.event-responsible {
+    max-width: 180px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.event-responsible, .event-message {
+    padding-left: 8px;
+}
+.form-control {
+    border: 1px solid #d7d7d7;
+    height: 36px;
+    -webkit-border-radius: 6px;
+    -moz-border-radius: 6px;
+    border-radius: 6px;
+}

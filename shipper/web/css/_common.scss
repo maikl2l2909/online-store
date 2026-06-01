@@ -1,0 +1,30 @@
+@import "@material/button/mdc-button";
+@import "@material/typography/mdc-typography";
+
+html {
+  font-size: 16px;
+}
+
+body {
+  font-family: Roboto, sans-serif;
+}
+
+.button-shaped {
+  -webkit-border-radius: 18px;
+  -moz-border-radius: 18px;
+  border-radius: 18px;
+}
+
+.summary {
+  @extend .mdc-typography--caption
+}
+
+.table-bordered {
+  border: none;
+}
+
+.table-bordered>thead>tr>th, .table-bordered>tbody>tr>th, .table-bordered>tfoot>tr>th, .table-bordered>thead>tr>td, .table-bordered>tbody>tr>td, .table-bordered>tfoot>tr>td {
+  border: 1px solid rgba(0, 0, 0, .12);
+  border-left: none;
+  border-right: none;
+}

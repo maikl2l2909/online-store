@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpbu xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://schema.phpbu.de/5.1/phpbu.xsd">
+    <logging>
+        <log type="json" target="backups/log.json"/>
+    </logging>
+    <adapters>
+        <adapter type="dotenv" name="environment">
+            <option name="file" value=".env"/>
+        </adapter>
+    </adapters>
+    <backups>
+        <backup name="modnayamoda.by">
+            <source type="mysqldump">
+                <option name="host" value="adapter:environment:DB_HOST"/>
+                <option name="port" value="adapter:environment:DB_PORT"/>
+                <option name="databases" value="adapter:environment:DB_NAME"/>
+                <option name="user" value="adapter:environment:DB_USERNAME"/>
+                <option name="password" value="adapter:environment:DB_PASSWORD"/>
+            </source>
+            <target dirname="backups" filename="modnayamoda.by_%d-%m-%Y_%H-%i.sql" compress="gzip"/>
+            <cleanup type="quantity">
+                <option name="amount" value="20"/>
+            </cleanup>
+    </backup>
+    </backups>
+</phpbu>

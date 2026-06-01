@@ -1,0 +1,40 @@
+@import "./common";
+@import "@material/typography/mdc-typography";
+@import "@material/layout-grid/mdc-layout-grid";
+@import "@material/button/mdc-button";
+//@import "@material/top-app-bar/mdc-top-app-bar";
+
+html {
+  height: unset;
+}
+
+body {
+  background-color: #fff;
+}
+
+.wrap > .container {
+  /*display: none;*/
+}
+
+.contact-us {
+  margin-top: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+h1 {
+  margin: 0;
+}
+
+.h2 {
+  margin-top: 0;
+  text-align: center;
+}
+
+.banner {
+  img {
+    width: 100%;
+  }
+}
+

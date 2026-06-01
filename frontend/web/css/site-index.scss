@@ -1,0 +1,43 @@
+@import "./common";
+@import "./sidebar";
+@import "./grid";
+@import "@material/layout-grid/mdc-layout-grid";
+
+.slick-dotted.slick-slider {
+  margin-bottom: 0 !important;
+}
+
+ul.slick-dots {
+  bottom: 5px;
+}
+
+.banner-block {
+  margin-bottom: 8px;
+
+  .mdc-layout-grid__inner {
+    grid-auto-rows: 1fr;
+
+    .mdc-card {
+      @include mdc-card-shape-radius(8px);
+
+      background-color: hotpink;
+      -webkit-box-shadow: none;
+      -moz-box-shadow: none;
+      box-shadow: none;
+      padding: 24px 24px 32px;
+      justify-content: flex-end;
+    }
+
+    .mini-banner {
+      @extend .mdc-typography--headline5;
+
+      color: #ffffff;
+      font-weight: 500;
+    }
+  }
+}
+
+.col-right-header {
+  padding-bottom: 12px;
+  margin-bottom: 16px
+}

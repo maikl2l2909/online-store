@@ -1,0 +1,2 @@
+<?= $form->field($model->getModel('profile'), 'discounts_and_promotions')->checkbox()->label('Скидки и акции') ?>
+<?= $form->field($model->getModel('profile'), 'waiting_list')->checkbox()->label('Лист ожидания') ?>

@@ -1,0 +1,46 @@
+@import "./common";
+@import "@material/button/mdc-button";
+
+.table {
+  .item-title-product {
+
+  }
+
+  .item-title-brand {
+    font-weight: 300;
+  }
+
+  .options {
+    table {
+      border-spacing: 0;
+      tr {
+        td {
+          padding: unset;
+          border: unset !important;
+        }
+
+        .option {
+          width: 70px;
+          color: rgba(0,0,0,.54);
+          color: var(--mdc-theme-text-secondary-on-background,rgba(0,0,0,.54));
+        }
+      }
+    }
+  }
+
+  .position-sum-price {
+
+  }
+
+  .td-price {
+    font-weight: 500;
+    margin-top: 5px;
+    text-align: right;
+  }
+
+  .td-total {
+    font-weight: 500;
+    padding-top: 14px;
+    text-align: right;
+  }
+}

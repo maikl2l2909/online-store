@@ -1,0 +1,23 @@
+@import "./common";
+@import "@material/list/mdc-list";
+@import "@material/card/mdc-card";
+@import "@material/button/mdc-button";
+@import "@material/textfield/mdc-text-field";
+@import "@material/layout-grid/mdc-layout-grid";
+
+.form-control:not(:focus) {
+  border: none;
+}
+
+label {
+  margin-bottom: 0;
+}
+
+.card h3 {
+  padding: 16px 0 12px 0;
+  margin: 0;
+}
+
+.event-date {
+  white-space: nowrap;
+}

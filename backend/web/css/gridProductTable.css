@@ -1,0 +1,36 @@
+#gridProductTable {
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+}
+
+.sku,
+.price,
+.price_discount,
+.groupPriceDiscountCheckboxes,
+.groupStatusCheckboxes {
+    width: 100px;
+}
+
+.image {
+    width: 90px;
+}
+
+.brand {
+    width: 240px;
+}
+
+input[name="price"],
+input[name="price_discount"] {
+    width: 100%;
+}
+
+.groupSizeCheckboxes {
+    width: 260px;
+}
+
+.groupPriceDiscountCheckboxes,
+.groupStatusCheckboxes {
+    text-align: center;
+}

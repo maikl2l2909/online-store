@@ -1,0 +1,131 @@
+@import "./variables";
+@import "@material/typography/mdc-typography";
+@import "@material/card/mdc-card";
+
+html {
+  font-size: 16px;
+}
+
+@media (max-width: 479px) {
+  html {
+    font-size: 14px;
+  }
+}
+
+body {
+  /*background: #f6f6f6;*/
+}
+
+a.hc-nav-trigger {
+  position: unset;
+  padding: 12px;
+  width: 48px;
+  min-width: 48px;
+  height: 48px;
+
+  span {
+    left: unset;
+  }
+}
+
+.navbar:first-child {
+  .navbar-brand {
+    display: flex;
+    padding: 4px;
+
+    img {
+      width: 100%;
+      align-self: center;
+    }
+  }
+
+  .collapse.navbar-collapse {
+    align-items: center;
+
+    .header-title-contacts {
+      color: #ffffff;
+      margin-left: 24px;
+
+      .header-title-phone {
+        a,
+        a:focus {
+          color: #ffffff;
+          text-decoration: none;
+        }
+      }
+
+      .header-title-location {
+        font-size: 13px;
+      }
+    }
+
+    .header-title-description {
+      display: flex;
+      float: left;
+      align-items: center;
+      color: #ffffff;
+      font-size: 11px;
+      line-height: 13px;
+      margin-left: 24px;
+    }
+
+    .navbar-right {
+      li {
+        .mdc-button__icon {
+          margin-left: 0;
+          margin-right: 8px;
+          display: inline-block;
+          width: 18px;
+          height: 18px;
+          font-size: 18px;
+          vertical-align: top;
+        }
+      }
+    }
+
+  }
+}
+
+.shoppingCartButtonOutDropDownList {
+  a {
+    padding: 12px;
+    align-self: center;
+
+    .cart-widget {
+      white-space: nowrap;
+    }
+  }
+}
+
+.sizeContainer__item--active,
+.sizeContainer__item:hover {
+  border: 1px solid $mdc-theme-primary;
+  -webkit-box-shadow: inset 0 0 0 1px $mdc-theme-primary;
+  box-shadow: inset 0 0 0 1px $mdc-theme-primary;
+  color: $mdc-theme-primary;
+}
+
+.sp-form {
+  padding: 0 !important;
+
+  .sp-field {
+    .sp-checkbox-option {
+      label {
+        font-size: 0.75rem !important;
+        @extend .mdc-typography--caption;
+      }
+    }
+  }
+}
+
+.social-media-icon {
+  width: 32px;
+  margin-right: 8px;
+}
+
+.payment-systems-logos {
+  li {
+    padding: 0 8px 8px 0;
+  }
+}
+

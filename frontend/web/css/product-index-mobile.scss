@@ -1,0 +1,82 @@
+@import "./common";
+@import "./reviews";
+@import "@material/button/mdc-button";
+@import "@material/layout-grid/mdc-layout-grid";
+@import "@material/list/mdc-list";
+
+.breadcrumb {
+  padding: 8px 0;
+}
+
+.slick-slider {
+  margin-bottom: 0 !important;
+
+  .slick-dots {
+    bottom: 4px;
+    text-align: right;
+
+    li button:before {
+      font-size: 4px;
+    }
+  }
+}
+
+h1 {
+  margin-top: 16px;
+  font-weight: 500 !important;
+}
+
+.brand-price-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  .price {
+    font-weight: 500;
+  }
+}
+
+.sizeContainer__item {
+  border-color: rgba(0, 0, 0, .38);
+  -webkit-border-radius: 4px;
+  -moz-border-radius: 4px;
+  border-radius: 4px;
+}
+
+.notifications-mobile {
+  margin-bottom: 8px;
+}
+
+.button-text {
+  font-weight: 500 !important;
+}
+
+.product-about {
+  margin-top: 16px;
+}
+
+hr {
+  margin-top: 16px;
+  margin-bottom: 16px;
+}
+
+.attribute-list__name {
+  font-weight: 500;
+  color: inherit;
+}
+
+h2 {
+  margin-top: 0;
+}
+
+.navigation-links {
+  li {
+    a {
+      position: absolute;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      left: 0;
+    }
+  }
+}

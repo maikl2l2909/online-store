@@ -1,0 +1,35 @@
+@import "./common";
+@import "@material/list/mdc-list";
+@import "@material/typography/mdc-typography";
+@import "@material/button/mdc-button";
+
+.phone-cart-item-info {
+  width: 70%;
+}
+table {
+  tr {
+    td {
+      padding: unset !important;
+      border: unset !important;
+    }
+
+    .option {
+      width: 70px;
+      color: rgba(0, 0, 0, .54);
+      color: var(--mdc-theme-text-secondary-on-background, rgba(0, 0, 0, .54));
+    }
+  }
+}
+
+.cart_total_wrap {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-top: 16px;
+  margin-bottom: 16px;
+
+  .cart-total {
+    font-weight: 500;
+  }
+}
+

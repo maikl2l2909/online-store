@@ -1,0 +1,25 @@
+RewriteEngine On
+#Force non-www:
+RewriteCond %{HTTP_HOST} ^www\.(.*)$ [NC]
+RewriteRule ^(.*)$ https://modnayamoda.by/$1 [R=301,L]
+
+RewriteCond %{HTTP_HOST} ^modnajamoda\.by$ [NC]
+RewriteRule ^(.*)$ https://modnayamoda.by/$1 [R=301,L]
+
+#Чтобы не перенаправлять на локалке
+RewriteCond %{HTTP_HOST} !=localhost
+RewriteCond %{HTTP_HOST} !=127.0.0.1
+RewriteCond %{REMOTE_ADDR} !=127.0.0.1
+RewriteCond %{REMOTE_ADDR} !=::1
+
+# http -> https
+RewriteCond %{HTTPS} !on
+RewriteCond %{HTTP:X-Forwarded-Proto} !https
+RewriteRule (.*) https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
+
+RewriteRule ^buter$ /brand/buter [R=301,L]
+RewriteRule ^page/(dostavka-i-oplata|delivery-\w+)$ /dostavka [R=301,L]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule . index.php

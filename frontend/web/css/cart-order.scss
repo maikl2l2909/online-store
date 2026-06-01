@@ -1,0 +1,23 @@
+@import "./common";
+
+.card {
+  margin-top: 0;
+}
+
+.location {
+  display: flex;
+
+  .tab {
+    flex-basis: 100%;
+    height: 80px;
+    //border: 1px solid $mdc-theme-primary;
+    margin: 0;
+    padding: 11px 12px;
+  }
+}
+
+.delivery-method {
+  .tab {
+
+  }
+}

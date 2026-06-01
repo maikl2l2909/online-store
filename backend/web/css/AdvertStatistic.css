@@ -1,0 +1,8 @@
+#AdvertStatisticGrid th.EmptyThead,
+#AdvertStatisticGrid th.GroupLabel {
+    border-bottom: none;
+}
+
+#AdvertStatisticGrid th.GroupLabel {
+    text-align: center;
+}

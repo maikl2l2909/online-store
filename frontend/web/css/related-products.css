@@ -1,0 +1,188 @@
+.carousel-col {
+    position: relative;
+    min-height: 1px;
+    padding: 5px;
+    float: left;
+}
+
+.active > div { display:none; }
+.active > div:first-child { display:block; }
+
+/*================ скрытие блоков которые не помещаются в слайдер при листании слайдера ===============*/
+.carousel-item-next > div { display:none; }
+.carousel-item-next > div:first-child { display:block; }
+
+.carousel-item-prev > div { display:none; }
+.carousel-item-prev > div:first-child { display:block; }
+/*==========================*/
+
+/*xs*/
+@media (max-width: 767px) {
+    .carousel-col                { width: 50%; }
+    .active > div:first-child + div { display:block; }
+
+    .carousel-item-next > div:first-child + div { display:block; }
+
+    /*=========================*/
+
+    .carousel-inner .carousel-item-right.active,
+    .carousel-inner .carousel-item-next {
+        transform: translateX(50%);
+    }
+
+    .carousel-inner .carousel-item-left.active,
+    .carousel-inner .carousel-item-prev {
+        transform: translateX(-50%)
+    }
+
+    .carousel-inner .carousel-item-right,
+    .carousel-inner .carousel-item-left{
+        transform: translateX(0);
+    }
+
+    .related-price {
+        font-size: 16px !important;
+    }
+
+    .related-price.discount {
+        font-size: 10px !important;
+    }
+}
+
+/*sm*/
+@media (min-width: 768px) and (max-width: 991px) {
+    .carousel-col                { width: 33.333%; }
+    .active > div:first-child + div { display:block; }
+    .active > div:first-child + div + div { display:block; }
+
+    .carousel-item-next > div:first-child + div { display:block; }
+    .carousel-item-next > div:first-child + div + div { display:block; }
+
+    /*=========================*/
+
+    .carousel-inner .carousel-item-right.active,
+    .carousel-inner .carousel-item-next {
+        transform: translateX(33.333%);
+    }
+
+    .carousel-inner .carousel-item-left.active,
+    .carousel-inner .carousel-item-prev {
+        transform: translateX(-33.333%)
+    }
+
+    .carousel-inner .carousel-item-right,
+    .carousel-inner .carousel-item-left{
+        transform: translateX(0);
+    }
+}
+
+/*md*/
+@media (min-width: 992px) and (max-width: 1199px) {
+    .carousel-col                { width: 25%; }
+    .active > div:first-child + div { display:block; }
+    .active > div:first-child + div + div { display:block; }
+    .active > div:first-child + div + div + div { display:block; }
+
+    .carousel-item-next > div:first-child + div { display:block; }
+    .carousel-item-next > div:first-child + div + div { display:block; }
+    .carousel-item-next > div:first-child + div + div + div { display:block; }
+
+    /*=========================*/
+
+    .carousel-inner .carousel-item-right.active,
+    .carousel-inner .carousel-item-next {
+        transform: translateX(25%);
+    }
+
+    .carousel-inner .carousel-item-left.active,
+    .carousel-inner .carousel-item-prev {
+        transform: translateX(-25%)
+    }
+
+    .carousel-inner .carousel-item-right,
+    .carousel-inner .carousel-item-left{
+        transform: translateX(0);
+    }
+
+    .carousel-control {
+        width: 60px;
+    }
+}
+
+/*lg*/
+@media (min-width: 1200px) {
+    .carousel-col                { width: 16.66666%; }
+    .active > div:first-child + div { display:block; }
+    .active > div:first-child + div + div { display:block; }
+    .active > div:first-child + div + div + div { display:block; }
+    .active > div:first-child + div + div + div + div { display:block; }
+    .active > div:first-child + div + div + div + div + div { display:block; }
+
+    .carousel-item-next > div:first-child + div { display:block; }
+    .carousel-item-next > div:first-child + div + div { display:block; }
+    .carousel-item-next > div:first-child + div + div + div { display:block; }
+    .carousel-item-next > div:first-child + div + div + div + div { display:block; }
+    .carousel-item-next > div:first-child + div + div + div + div + div { display:block; }
+
+    /*=========================*/
+
+    .carousel-inner .carousel-item-right.active,
+    .carousel-inner .carousel-item-next {
+        transform: translateX(16.66666%);
+    }
+
+    .carousel-inner .carousel-item-left.active,
+    .carousel-inner .carousel-item-prev {
+        transform: translateX(-16.66666%)
+    }
+
+    .carousel-inner .carousel-item-right,
+    .carousel-inner .carousel-item-left{
+        transform: translateX(0);
+    }
+
+    .carousel-control {
+        width: 60px;
+    }
+
+}
+
+.related-price {
+    color: #3a4e58;
+    font-family: Roboto,sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.related-price.discount {
+    float: right;
+    text-decoration: line-through;
+    color: #878787;
+    font-size: 14px;
+}
+
+.brand-logo {
+    white-space: nowrap;
+    word-wrap: normal;
+    font-size: 16px !important;
+    color: #555 !important;
+    text-align: center;
+
+    height: 38px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.carousel-item .related-name,
+.carousel-item .caption-sku
+{
+    text-overflow: ellipsis;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+.carousel-control.right, .carousel-control.left {
+    background-image: none;
+}

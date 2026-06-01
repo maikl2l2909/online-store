@@ -1,0 +1,16 @@
+.smallColumn {
+    width: 100px;
+}
+
+.mediumColumn {
+    width: 150px;
+}
+
+.largeColumn {
+    width: 200px;
+}
+
+/* hack, don't use */
+.kv-table-footer {
+    display: none;
+}

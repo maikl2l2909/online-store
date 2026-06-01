@@ -1,0 +1,16 @@
+@import "./common";
+@import "@material/button/mdc-button";
+@import "@material/textfield/mdc-text-field";
+
+.post {
+  display: flex;
+}
+
+.post * {
+  vertical-align: middle;
+  padding: 0 2px;
+}
+
+.grid-view tbody .post i.material-icons {
+  opacity: 1;
+}
